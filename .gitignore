@@ -1,0 +1,35 @@
+# Dépendances
+node_modules/
+package-lock.json
+yarn.lock
+
+# Variables d'environnement
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Base de données locale
+*.db
+*.sqlite
+
+# Fichiers temporaires
+temp/
+tmp/
+cache/
+
+# Build
+dist/
+build/
